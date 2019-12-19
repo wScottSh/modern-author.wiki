@@ -1,1 +1,1 @@
-![](![](https://github.com/wScottSh/modern-author/blob/master/images/20191218210838.jpg))
+![](https://github.com/wScottSh/modern-author/blob/master/images/20191218210838.jpg)
